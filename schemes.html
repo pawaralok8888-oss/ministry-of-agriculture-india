@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schemes & Programs | Ministry of Agriculture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .filter-section {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            margin-top: -30px;
+            position: relative;
+            z-index: 10;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .filter-section input {
+            flex: 1;
+            padding: 12px 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+        .filter-section input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+        
+        .schemes-list {
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .scheme-item {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-top: 4px solid var(--primary-color);
+            display: flex;
+            flex-direction: column;
+        }
+        .scheme-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+        .scheme-item h3 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        .scheme-item p {
+            color: #555;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+        .scheme-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 0.9rem;
+            color: #888;
+        }
+        .status-active {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <div class="container main-nav">
+            <a href="index.html" class="logo-container">
+                <img src="assets/logo.png" alt="Ministry of Agriculture Logo">
+                <div class="logo-text">
+                    <h1>Ministry of Agriculture <br>& Farmers Welfare</h1>
+                    <p>Government of India</p>
+                </div>
+            </a>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="schemes.html" class="active">Schemes</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('assets/6.jpg'); background-size: cover; background-position: center; padding: 140px 0; text-align: center;">
+        <div class="container">
+            <h1 style="color: white; font-size: 3rem;">Schemes & Programs</h1>
+            <p style="color: white; font-size: 1.1rem;">Comprehensive information on all agricultural schemes for the welfare of farmers.</p>
+        </div>
+    </div>
+
+    <main id="main-content" style="padding-bottom: 80px;">
+        <div class="container">
+
+
+            <div class="schemes-list" id="schemes-container">
+                <!-- Scheme 1 -->
+                <div class="scheme-item">
+                    <h3>Agriculture Infrastructure Fund</h3>
+                    <p>he role of infrastructure is crucial for agriculture development and for taking the production dynamics to the next level. It is only through the development of infrastructure, especially at the post harvest stage that the produce can be optimally utilized with opportunity for value addition and fair deal for the farmers. Development of such infrastructure shall also address the vagaries of nature, the regional disparities, development of human resource and realization of full potential of our limited land resource.</p>
+                    <a href="https://agriinfra.dac.gov.in/" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;">Apply / Details</a>
+                    <div class="scheme-meta">
+                        <span><i class="fas fa-tag"></i> Infrastructure Fund Support</span>
+                        <span class="status-active"><i class="fas fa-check-circle"></i> Active</span>
+                    </div>
+                </div>
+
+                <!-- Scheme 2 -->
+                <div class="scheme-item">
+                    <h3>ATMA (Agricultural Technology Management Agency)</h3>
+                    <p>The ATMA scheme is a centrally sponsored program launched in 2005 to promote a decentralized, farmer-driven agricultural extension system. Operating in 588 rural districts, it aids in transferring modern technology and best practices to farmers through training, demonstrations, and exposure visits.</p>
+                    <a href="https://extensionreforms.da.gov.in/DashBoard_Statusatma.aspx" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;">Apply / Details</a>
+                    <div class="scheme-meta">
+                        <span><i class="fas fa-shield-alt"></i>  Management Agency</span>
+                        <span class="status-active"><i class="fas fa-check-circle"></i> Active</span>
+                    </div>
+                </div>
+
+                <!-- Scheme 3 -->
+                <div class="scheme-item">
+                    <h3>PM-Kisan Samman Nidhi</h3>
+                    <p>The PM-Kisan Samman Nidhi scheme is a central sector, direct benefit transfer (DBT) program launched on February 24, 2019, to provide income support to landholding farmers in India. It provides an annual financial benefit of ₹6,000 in three equal installments of ₹2,000 every four months to eligible farmers, aiming to help them buy agricultural inputs and manage household needs.</p>
+                    <a href="https://pmkisan.gov.in/" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;">Apply / Details</a>
+                    <div class="scheme-meta">
+                        <span><i class="fas fa-store"></i> Income Support</span>
+                        <span class="status-active"><i class="fas fa-check-circle"></i> Active</span>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ministry of Agriculture & Farmers Welfare, Government of India. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
