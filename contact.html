@@ -115,12 +115,16 @@
             
             <nav>
                 <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="schemes.html">Schemes</a></li>
-                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="schemes.html" data-i18n="nav_schemes">Schemes</a></li>
+                    <li><a href="contact.html" class="active" data-i18n="nav_contact">Contact Us</a></li>
                 </ul>
             </nav>
+            <div class="language-select" style="margin-left:auto; margin-right:10px;">
+                <button class="lang-btn" data-lang="en" style="background:#fff;color:#000;border:1px solid #ccc;padding:5px 10px;cursor:pointer;">English</button>
+                <button class="lang-btn" data-lang="hi" style="background:#fff;color:#000;border:1px solid #ccc;padding:5px 10px;margin-left:5px;cursor:pointer;">हिन्दी</button>
+            </div>
 
             <div class="hamburger">
                 <i class="fas fa-bars"></i>
@@ -130,8 +134,8 @@
 
     <div class="page-header" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('assets/banner.jpg'); background-size: cover; background-position: center; padding: 140px 0; text-align: center;">
         <div class="container">
-            <h1 style="color: white; font-size: 3rem;">Contact Us</h1>
-            <p style="color: white; font-size: 1.1rem;">Get in touch with the Ministry for queries, feedback, or assistance.</p>
+            <h1 style="color: white; font-size: 3rem;" data-i18n="contact_page_title">Contact Us</h1>
+            <p style="color: white; font-size: 1.1rem;" data-i18n="contact_page_subtitle">Get in touch with the Ministry for queries, feedback, or assistance.</p>
         </div>
     </div>
 
@@ -139,46 +143,46 @@
         <div class="container">
             <div class="contact-container">
                 <div class="contact-info">
-                    <h2 style="margin-bottom: 30px;">Get in Touch</h2>
+                    <h2 style="margin-bottom: 30px;" data-i18n="contact_get_in_touch">Get in Touch</h2>
                     
                     <div class="info-card">
                         <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
                         <div>
-                            <h3 style="margin-bottom: 5px; font-size: 1.2rem;">Address</h3>
-                            <p style="color: #666; line-height: 1.6;">Department of Agriculture & Farmers Welfare<br>Krishi Bhavan, Dr. Rajendra Prasad Road,<br>New Delhi-110001, India</p>
+                            <h3 style="margin-bottom: 5px; font-size: 1.2rem;" data-i18n="contact_address_title">Address</h3>
+                            <p style="color: #666; line-height: 1.6;" data-i18n="contact_address_desc">Department of Agriculture &amp; Farmers Welfare, Krishi Bhavan, Dr. Rajendra Prasad Road, New Delhi-110001, India</p>
                         </div>
                     </div>
 
                     <div class="info-card">
                         <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
                         <div>
-                            <h3 style="margin-bottom: 5px; font-size: 1.2rem;">Phone / Helpline</h3>
-                            <p style="color: #666; line-height: 1.6;">Board No: 011-23388911<br>Kisan Call Center: 1800-180-1551<br>(Toll Free)</p>
+                            <h3 style="margin-bottom: 5px; font-size: 1.2rem;" data-i18n="contact_phone_title">Phone / Helpline</h3>
+                            <p style="color: #666; line-height: 1.6;" data-i18n="contact_phone_desc">Board No: 011-23388911 | Kisan Call Center: 1800-180-1551 (Toll Free)</p>
                         </div>
                     </div>
 
                     <div class="info-card" style="border: none;">
                         <div class="info-icon"><i class="fas fa-envelope"></i></div>
                         <div>
-                            <h3 style="margin-bottom: 5px; font-size: 1.2rem;">Email</h3>
+                            <h3 style="margin-bottom: 5px; font-size: 1.2rem;" data-i18n="contact_email_title">Email</h3>
                             <p style="color: #666; line-height: 1.6;">contact-agri@gov.in<br>support-pmkisan@gov.in</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="contact-form">
-                    <h2 style="margin-bottom: 25px;">Send a Message</h2>
+                    <h2 style="margin-bottom: 25px;" data-i18n="contact_send_message">Send a Message</h2>
                     <form onsubmit="event.preventDefault(); alert('Form submitted successfully! (This is a conceptual design)');">
                         <div class="form-group">
-                            <label for="name">Full Name *</label>
-                            <input type="text" id="name" class="form-control" required placeholder="Enter your full name">
+                            <label for="name" data-i18n="contact_fullname">Full Name *</label>
+                            <input type="text" id="name" class="form-control" required placeholder="Enter your full name" data-i18n="contact_name_placeholder">
                         </div>
                         <div class="form-group">
-                            <label for="email">Email Address *</label>
-                            <input type="email" id="email" class="form-control" required placeholder="Enter your email">
+                            <label for="email" data-i18n="contact_email">Email Address *</label>
+                            <input type="email" id="email" class="form-control" required placeholder="Enter your email" data-i18n="contact_email_placeholder">
                         </div>
                         <div class="form-group">
-                            <label for="subject">Subject *</label>
+                            <label for="subject" data-i18n="contact_subject">Subject *</label>
                             <select id="subject" class="form-control" required>
                                 <option value="" disabled selected>Select a subject</option>
                                 <option value="scheme">Query regarding a Scheme</option>
@@ -188,10 +192,10 @@
                             </select>
                         </div>
                         <div class="form-group">
-                            <label for="message">Message *</label>
+                            <label for="message" data-i18n="contact_message">Message *</label>
                             <textarea id="message" class="form-control" required placeholder="Type your message here..."></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">Submit Message</button>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;" data-i18n="contact_submit">Submit Message</button>
                     </form>
                 </div>
             </div>
@@ -213,5 +217,6 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/language.js"></script>
 </body>
 </html>

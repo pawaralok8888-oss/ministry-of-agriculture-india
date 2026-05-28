@@ -97,12 +97,16 @@
             
             <nav>
                 <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html" class="active">About Us</a></li>
-                    <li><a href="schemes.html">Schemes</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="schemes.html" data-i18n="nav_schemes">Schemes</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact Us</a></li>
                 </ul>
             </nav>
+            <div class="language-select" style="margin-left:auto; margin-right:10px;">
+                <button class="lang-btn" data-lang="en" style="background:#fff;color:#000;border:1px solid #ccc;padding:5px 10px;cursor:pointer;">English</button>
+                <button class="lang-btn" data-lang="hi" style="background:#fff;color:#000;border:1px solid #ccc;padding:5px 10px;margin-left:5px;cursor:pointer;">हिन्दी</button>
+            </div>
 
             <div class="hamburger">
                 <i class="fas fa-bars"></i>
@@ -112,41 +116,41 @@
 
     <div class="page-header" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('assets/b.jpg'); background-size: cover; background-position: center; padding: 140px 0; text-align: center;">
         <div class="container">
-            <h1 style="color: white; font-size: 3rem;">About The Ministry</h1>
-            <p style="color: white; font-size: 1.1rem;">Know about our organizational structure, mandate, and objectives.</p>
+            <h1 style="color: white; font-size: 3rem;" data-i18n="about_page_title">About The Ministry</h1>
+            <p style="color: white; font-size: 1.1rem;" data-i18n="about_page_subtitle">Know about our organizational structure, mandate, and objectives.</p>
         </div>
     </div>
 
     <main id="main-content" class="section-padding">
         <div class="container about-content">
             <div class="about-text">
-                <h2 style="margin-bottom: 20px;">Overview</h2>
-                <p style="margin-bottom: 15px; font-size: 1.1rem; line-height: 1.8;">Agriculture plays a vital role in India's economy. Over 58% of the rural households depend on agriculture as their principal means of livelihood. The Department of Agriculture and Farmers Welfare (DA&FW) is one of the three constituent Departments of the Ministry of Agriculture & Farmers Welfare.</p>
-                <p style="margin-bottom: 15px; font-size: 1.1rem; line-height: 1.8;">The Department is organized into 28 Divisions and has five attached offices and twenty-one subordinate offices which are spread across the country for coordination with state level agencies and implementation of Central Sector Schemes.</p>
+                <h2 style="margin-bottom: 20px;" data-i18n="about_overview">Overview</h2>
+                <p style="margin-bottom: 15px; font-size: 1.1rem; line-height: 1.8;" data-i18n="about_p1">Agriculture plays a vital role in India's economy. Over 58% of the rural households depend on agriculture as their principal means of livelihood. The Department of Agriculture and Farmers Welfare (DA&FW) is one of the three constituent Departments of the Ministry of Agriculture & Farmers Welfare.</p>
+                <p style="margin-bottom: 15px; font-size: 1.1rem; line-height: 1.8;" data-i18n="about_p2">The Department is organized into 28 Divisions and has five attached offices and twenty-one subordinate offices which are spread across the country for coordination with state level agencies and implementation of Central Sector Schemes.</p>
                 
                 <div class="mission-vision">
                     <div class="mv-box">
-                        <h3><i class="fas fa-bullseye" style="color: var(--secondary-color);"></i> Our Mission</h3>
-                        <p>To enhance agricultural productivity, farmer incomes, and ensure food security for the nation through sustainable practices and technology adoption.</p>
+                        <h3><i class="fas fa-bullseye" style="color: var(--secondary-color);"></i> <span data-i18n="about_mission_title">Our Mission</span></h3>
+                        <p data-i18n="about_mission_desc">To enhance agricultural productivity, farmer incomes, and ensure food security for the nation through sustainable practices and technology adoption.</p>
                     </div>
                     <div class="mv-box">
-                        <h3><i class="fas fa-eye" style="color: var(--secondary-color);"></i> Our Vision</h3>
-                        <p>A resilient, profitable, and globally competitive agricultural sector that serves as the backbone of the Indian economy.</p>
+                        <h3><i class="fas fa-eye" style="color: var(--secondary-color);"></i> <span data-i18n="about_vision_title">Our Vision</span></h3>
+                        <p data-i18n="about_vision_desc">A resilient, profitable, and globally competitive agricultural sector that serves as the backbone of the Indian economy.</p>
                     </div>
                 </div>
 
-                <h2 style="margin-top: 40px; margin-bottom: 20px;">Key Functions</h2>
+                <h2 style="margin-top: 40px; margin-bottom: 20px;" data-i18n="about_key_functions">Key Functions</h2>
                 <ul style="list-style-type: disc; margin-left: 20px; line-height: 1.8; font-size: 1.05rem;">
-                    <li>Formulation and implementation of national policies and programs for the development of agriculture.</li>
-                    <li>Assisting States in enhancing agricultural production and productivity.</li>
-                    <li>Promoting agricultural mechanization and post-harvest technology.</li>
-                    <li>Providing financial support and subsidies to farmers.</li>
-                    <li>Monitoring and analyzing agricultural data and statistics.</li>
+                    <li data-i18n="about_fn1">Formulation and implementation of national policies and programs for the development of agriculture.</li>
+                    <li data-i18n="about_fn2">Assisting States in enhancing agricultural production and productivity.</li>
+                    <li data-i18n="about_fn3">Promoting agricultural mechanization and post-harvest technology.</li>
+                    <li data-i18n="about_fn4">Providing financial support and subsidies to farmers.</li>
+                    <li data-i18n="about_fn5">Monitoring and analyzing agricultural data and statistics.</li>
                 </ul>
             </div>
 
             <div class="about-sidebar">
-                <h3 style="margin-bottom: 25px; text-align: center; border-bottom: 2px solid var(--primary-color); padding-bottom: 10px;">Leadership</h3>
+                <h3 style="margin-bottom: 25px; text-align: center; border-bottom: 2px solid var(--primary-color); padding-bottom: 10px;" data-i18n="about_leadership">Leadership</h3>
                 
                 <div class="leadership-card">
                     <!-- Placeholder avatar -->
@@ -205,5 +209,6 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/language.js"></script>
 </body>
 </html>

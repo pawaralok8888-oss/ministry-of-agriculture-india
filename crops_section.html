@@ -1,0 +1,254 @@
+
+        <!-- Crops Encyclopedia Section -->
+        <style>
+            .crop-filters .filter-btn {
+                background: white; border: none; padding: 10px 20px; border-radius: 25px; font-weight: bold; color: #555; cursor: pointer; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: all 0.3s;
+            }
+            .crop-filters .filter-btn.active, .crop-filters .filter-btn:hover {
+                background: var(--primary-color); color: white;
+            }
+            .crop-card {
+                background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.08); transition: all 0.3s; display: flex; flex-direction: column; cursor: pointer;
+            }
+            .crop-card:hover {
+                transform: translateY(-5px); box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+            }
+            .crop-img-container {
+                height: 140px; display: flex; align-items: center; justify-content: center; padding: 20px;
+            }
+            .crop-icon { width: 80px; height: 80px; object-fit: contain; }
+            .crop-info { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
+            .crop-title { font-size: 1.2rem; margin-bottom: 10px; color: #333; line-height: 1.3; }
+            .crop-tag { display: inline-block; padding: 4px 10px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; margin-bottom: 15px; width: fit-content; }
+            .tag-kharif { background: #ffebd6; color: #e67e22; }
+            .tag-rabi { background: #e0f2f1; color: #00897b; }
+            .tag-cash { background: #f1f8e9; color: #558b2f; }
+            .tag-spices { background: #fbe9e7; color: #d84315; }
+            .tag-horti { background: #fce4ec; color: #c2185b; }
+            .crop-states { color: #666; font-size: 0.9rem; margin-bottom: 20px; flex-grow: 1; }
+            .crop-footer { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 15px; }
+            .crop-type { font-size: 0.8rem; font-weight: bold; color: #999; letter-spacing: 1px; }
+            .crop-details { color: var(--primary-color); font-weight: bold; font-size: 0.9rem; }
+        </style>
+        <section class="section-padding" style="background-color: #f4fbf4;">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 40px;">
+                    <p style="color: var(--secondary-color); font-weight: bold; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px;" data-i18n="crops_subtitle">— Crop Encyclopedia —</p>
+                    <h2 style="font-size: 2.8rem; color: var(--accent-color); margin-bottom: 15px;" data-i18n="crops_title">Crops of India — Complete Guide</h2>
+                    <p style="color: #555; font-size: 1.1rem; max-width: 700px; margin: 0 auto;" data-i18n="crops_desc">Explore India's rich agricultural heritage — from Kharif and Rabi to spices and cash crops. Click any crop to view detailed information.</p>
+                </div>
+
+                <!-- Filters -->
+                <div class="crop-filters" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-bottom: 40px;">
+                    <button class="filter-btn active" onclick="filterCrops('all')">🌾 ALL CROPS</button>
+                    <button class="filter-btn" onclick="filterCrops('kharif')">🌻 KHARIF</button>
+                    <button class="filter-btn" onclick="filterCrops('rabi')">❄️ RABI</button>
+                    <button class="filter-btn" onclick="filterCrops('cash-crop')">💰 CASH CROPS</button>
+                    <button class="filter-btn" onclick="filterCrops('spices')">🌶️ SPICES</button>
+                    <button class="filter-btn" onclick="filterCrops('horticulture')">🍎 HORTICULTURE</button>
+                </div>
+
+                <!-- Grid -->
+                <div class="crops-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 25px;">
+
+                    <div class="crop-card" data-category="kharif" onclick="alert('More details about Rice (Paddy) (CEREAL) grown in West Bengal, Uttar Pradesh, Punjab, Andhra Pradesh will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #fce4ce;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3014/3014411.png" alt="Rice (Paddy)" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Rice (Paddy) <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">चावल / धान</small></h3>
+                            <span class="crop-tag tag-kharif">KHARIF</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> West Bengal, Uttar Pradesh, Punjab, Andhra Pradesh</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">CEREAL</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="kharif" onclick="alert('More details about Maize (Corn) (CEREAL) grown in Madhya Pradesh, Karnataka, Maharashtra will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #fdf0c3;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1147/1147814.png" alt="Maize (Corn)" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Maize (Corn) <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">मक्का</small></h3>
+                            <span class="crop-tag tag-kharif">KHARIF</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Madhya Pradesh, Karnataka, Maharashtra</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">CEREAL</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="kharif" onclick="alert('More details about Soybean (OILSEED / PULSE) grown in Madhya Pradesh, Maharashtra, Rajasthan will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #f3e5f5;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/6122/6122115.png" alt="Soybean" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Soybean <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">सोयाबीन</small></h3>
+                            <span class="crop-tag tag-kharif">KHARIF</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Madhya Pradesh, Maharashtra, Rajasthan</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">OILSEED / PULSE</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="kharif" onclick="alert('More details about Groundnut (OILSEED) grown in Gujarat, Rajasthan, Andhra Pradesh will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #e8f5e9;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3233/3233630.png" alt="Groundnut" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Groundnut <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">मूंगफली</small></h3>
+                            <span class="crop-tag tag-kharif">KHARIF</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Gujarat, Rajasthan, Andhra Pradesh</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">OILSEED</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="rabi" onclick="alert('More details about Wheat (CEREAL) grown in Uttar Pradesh, Madhya Pradesh, Punjab will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #e3f2fd;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2821/2821817.png" alt="Wheat" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Wheat <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">गेहूँ</small></h3>
+                            <span class="crop-tag tag-rabi">RABI</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Uttar Pradesh, Madhya Pradesh, Punjab</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">CEREAL</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="rabi" onclick="alert('More details about Mustard (OILSEED) grown in Rajasthan, Madhya Pradesh, Haryana will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #fff8e1;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3024/3024523.png" alt="Mustard" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Mustard <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">सरसों</small></h3>
+                            <span class="crop-tag tag-rabi">RABI</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Rajasthan, Madhya Pradesh, Haryana</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">OILSEED</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="rabi" onclick="alert('More details about Gram (Chickpea) (PULSE) grown in Madhya Pradesh, Rajasthan, Maharashtra will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #fbe9e7;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/7504/7504246.png" alt="Gram (Chickpea)" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Gram (Chickpea) <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">चना</small></h3>
+                            <span class="crop-tag tag-rabi">RABI</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Madhya Pradesh, Rajasthan, Maharashtra</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">PULSE</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="cash-crop" onclick="alert('More details about Sugarcane (CASH CROP) grown in Uttar Pradesh, Maharashtra, Karnataka will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #e8f5e9;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2079/2079361.png" alt="Sugarcane" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Sugarcane <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">गन्ना</small></h3>
+                            <span class="crop-tag tag-cash">CASH CROP</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Uttar Pradesh, Maharashtra, Karnataka</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">CASH CROP</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="cash-crop" onclick="alert('More details about Cotton (FIBER) grown in Gujarat, Maharashtra, Telangana will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #ede7f6;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1792/1792942.png" alt="Cotton" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Cotton <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">कपास</small></h3>
+                            <span class="crop-tag tag-cash">CASH CROP</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Gujarat, Maharashtra, Telangana</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">FIBER</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="cash-crop" onclick="alert('More details about Tea (PLANTATION) grown in Assam, West Bengal, Tamil Nadu will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #e0f2f1;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3014/3014529.png" alt="Tea" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Tea <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">चाय</small></h3>
+                            <span class="crop-tag tag-cash">CASH CROP</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Assam, West Bengal, Tamil Nadu</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">PLANTATION</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="spices" onclick="alert('More details about Turmeric (SPICE) grown in Telangana, Maharashtra, Tamil Nadu will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #fff3e0;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/7667/7667954.png" alt="Turmeric" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Turmeric <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">हल्दी</small></h3>
+                            <span class="crop-tag tag-spices">SPICES</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Telangana, Maharashtra, Tamil Nadu</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">SPICE</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crop-card" data-category="horticulture" onclick="alert('More details about Mango (FRUIT) grown in Uttar Pradesh, Andhra Pradesh, Karnataka will be shown here.')">
+                        <div class="crop-img-container" style="background-color: #fffde7;">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2881/2881206.png" alt="Mango" class="crop-icon">
+                        </div>
+                        <div class="crop-info">
+                            <h3 class="crop-title">Mango <br><small style="color:#777; font-weight:normal; font-size:0.9rem;">आम</small></h3>
+                            <span class="crop-tag tag-horti">HORTICULTURE</span>
+                            <p class="crop-states"><i class="fas fa-map-marker-alt" style="color:#e74c3c;"></i> Uttar Pradesh, Andhra Pradesh, Karnataka</p>
+                            <div class="crop-footer">
+                                <span class="crop-type">FRUIT</span>
+                                <span class="crop-details">Details &rarr;</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <script>
+            function filterCrops(cat) {
+                // Update buttons
+                document.querySelectorAll('.crop-filters .filter-btn').forEach(btn => btn.classList.remove('active'));
+                event.target.classList.add('active');
+
+                // Filter cards
+                const cards = document.querySelectorAll('.crop-card');
+                cards.forEach(card => {
+                    if(cat === 'all' || card.getAttribute('data-category') === cat) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            }
+        </script>

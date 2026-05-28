@@ -99,12 +99,16 @@
             
             <nav>
                 <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="schemes.html" class="active">Schemes</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="schemes.html" class="active" data-i18n="nav_schemes">Schemes</a></li>
+                    <li><a href="contact.html" data-i18n="nav_contact">Contact Us</a></li>
                 </ul>
             </nav>
+            <div class="language-select" style="margin-left:auto; margin-right:10px;">
+                <button class="lang-btn" data-lang="en" style="background:#fff;color:#000;border:1px solid #ccc;padding:5px 10px;cursor:pointer;">English</button>
+                <button class="lang-btn" data-lang="hi" style="background:#fff;color:#000;border:1px solid #ccc;padding:5px 10px;margin-left:5px;cursor:pointer;">हिन्दी</button>
+            </div>
 
             <div class="hamburger">
                 <i class="fas fa-bars"></i>
@@ -114,8 +118,8 @@
 
     <div class="page-header" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('assets/6.jpg'); background-size: cover; background-position: center; padding: 140px 0; text-align: center;">
         <div class="container">
-            <h1 style="color: white; font-size: 3rem;">Schemes & Programs</h1>
-            <p style="color: white; font-size: 1.1rem;">Comprehensive information on all agricultural schemes for the welfare of farmers.</p>
+            <h1 style="color: white; font-size: 3rem;" data-i18n="schemes_page_title">Schemes & Programs</h1>
+            <p style="color: white; font-size: 1.1rem;" data-i18n="schemes_page_subtitle">Comprehensive information on all agricultural schemes for the welfare of farmers.</p>
         </div>
     </div>
 
@@ -126,34 +130,34 @@
             <div class="schemes-list" id="schemes-container">
                 <!-- Scheme 1 -->
                 <div class="scheme-item">
-                    <h3>Agriculture Infrastructure Fund</h3>
-                    <p>he role of infrastructure is crucial for agriculture development and for taking the production dynamics to the next level. It is only through the development of infrastructure, especially at the post harvest stage that the produce can be optimally utilized with opportunity for value addition and fair deal for the farmers. Development of such infrastructure shall also address the vagaries of nature, the regional disparities, development of human resource and realization of full potential of our limited land resource.</p>
-                    <a href="https://agriinfra.dac.gov.in/" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;">Apply / Details</a>
+                    <h3 data-i18n="scheme1_title">Agriculture Infrastructure Fund</h3>
+                    <p data-i18n="scheme1_desc">The role of infrastructure is crucial for agriculture development and for taking the production dynamics to the next level. It is only through the development of infrastructure, especially at the post harvest stage that the produce can be optimally utilized with opportunity for value addition and fair deal for the farmers.</p>
+                    <a href="https://agriinfra.dac.gov.in/" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;" data-i18n="scheme_apply">Apply / Details</a>
                     <div class="scheme-meta">
-                        <span><i class="fas fa-tag"></i> Infrastructure Fund Support</span>
-                        <span class="status-active"><i class="fas fa-check-circle"></i> Active</span>
+                        <span><i class="fas fa-tag"></i> <span data-i18n="scheme_tag1">Infrastructure Fund Support</span></span>
+                        <span class="status-active"><i class="fas fa-check-circle"></i> <span data-i18n="scheme_active">Active</span></span>
                     </div>
                 </div>
 
                 <!-- Scheme 2 -->
                 <div class="scheme-item">
-                    <h3>ATMA (Agricultural Technology Management Agency)</h3>
-                    <p>The ATMA scheme is a centrally sponsored program launched in 2005 to promote a decentralized, farmer-driven agricultural extension system. Operating in 588 rural districts, it aids in transferring modern technology and best practices to farmers through training, demonstrations, and exposure visits.</p>
-                    <a href="https://extensionreforms.da.gov.in/DashBoard_Statusatma.aspx" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;">Apply / Details</a>
+                    <h3 data-i18n="scheme2_title">ATMA (Agricultural Technology Management Agency)</h3>
+                    <p data-i18n="scheme2_desc">The ATMA scheme is a centrally sponsored program launched in 2005 to promote a decentralized, farmer-driven agricultural extension system. Operating in 588 rural districts, it aids in transferring modern technology and best practices to farmers through training, demonstrations, and exposure visits.</p>
+                    <a href="https://extensionreforms.da.gov.in/DashBoard_Statusatma.aspx" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;" data-i18n="scheme_apply">Apply / Details</a>
                     <div class="scheme-meta">
-                        <span><i class="fas fa-shield-alt"></i>  Management Agency</span>
-                        <span class="status-active"><i class="fas fa-check-circle"></i> Active</span>
+                        <span><i class="fas fa-shield-alt"></i> <span data-i18n="scheme_tag2">Management Agency</span></span>
+                        <span class="status-active"><i class="fas fa-check-circle"></i> <span data-i18n="scheme_active">Active</span></span>
                     </div>
                 </div>
 
                 <!-- Scheme 3 -->
                 <div class="scheme-item">
-                    <h3>PM-Kisan Samman Nidhi</h3>
-                    <p>The PM-Kisan Samman Nidhi scheme is a central sector, direct benefit transfer (DBT) program launched on February 24, 2019, to provide income support to landholding farmers in India. It provides an annual financial benefit of ₹6,000 in three equal installments of ₹2,000 every four months to eligible farmers, aiming to help them buy agricultural inputs and manage household needs.</p>
-                    <a href="https://pmkisan.gov.in/" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;">Apply / Details</a>
+                    <h3 data-i18n="scheme3_title">PM-Kisan Samman Nidhi</h3>
+                    <p data-i18n="scheme3_desc">The PM-Kisan Samman Nidhi scheme is a central sector, direct benefit transfer (DBT) program launched on February 24, 2019, to provide income support to landholding farmers in India. It provides an annual financial benefit of ₹6,000 in three equal installments of ₹2,000 every four months to eligible farmers, aiming to help them buy agricultural inputs and manage household needs.</p>
+                    <a href="https://pmkisan.gov.in/" class="btn btn-primary" style="text-align: center; margin-bottom: 15px; padding: 10px;" data-i18n="scheme_apply">Apply / Details</a>
                     <div class="scheme-meta">
-                        <span><i class="fas fa-store"></i> Income Support</span>
-                        <span class="status-active"><i class="fas fa-check-circle"></i> Active</span>
+                        <span><i class="fas fa-store"></i> <span data-i18n="scheme_tag3">Income Support</span></span>
+                        <span class="status-active"><i class="fas fa-check-circle"></i> <span data-i18n="scheme_active">Active</span></span>
                     </div>
                 </div>
 
@@ -172,5 +176,6 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/language.js"></script>
 </body>
 </html>
